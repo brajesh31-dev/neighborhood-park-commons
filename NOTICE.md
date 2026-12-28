@@ -1,0 +1,2 @@
+# Provenance
+Neighborhood Park Commons is independently written original source, fictional data and original vector art. The public [Built for NYC: AI Hackathon at NYPL](https://built-for-nyc.devpost.com/) organizer's brief mentions organizing neighborhood park use as a possible community web-app challenge. Only that broad concept is used; no participant entry, code, artwork, open data, contest claim, affiliation, request submission or real place. Capacities, slots and anonymous request IDs are invented. No booking or public policy claim, and no license grant in this draft.
