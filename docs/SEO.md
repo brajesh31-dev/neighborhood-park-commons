@@ -1,0 +1,2 @@
+# SEO
+The project base drives static titles/descriptions, unique canonical, Open Graph identity, local assets and sitemap. Eight canonical routes; 404 noindex without canonical. Robots references sitemap. Static zone descriptions read without script. No real park addresses, venue/event, opening hours, offers, reviews, reservation, geolocation or false affiliations in metadata or structured data. This is a fictional educational model.
