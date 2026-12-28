@@ -1,0 +1,2 @@
+# Contributing
+Propose a meaningful original design or model correction with precise expected behavior and test cases. Preserve fictional scope, exact deterministic capacity and compatibility contract, native controls, unique visible metrics and content-hash assets. Regenerate output and use model, static, actual app synthetic, HTTP and existing Chrome checks. Do not add real park data, group names, locations, payments, booking, external submission, copied participant work or unsupported fairness claims.
